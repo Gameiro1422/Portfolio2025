@@ -17,11 +17,13 @@ const Hero = () => {
 
           <div style={{display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center'}}> 
             <a href="#projects" className="btn">Ver Projetos</a>
-            <a 
-      href="/CV_Tomas_v2.pdf" 
-      download="CV_Tomas_v2.pdf" 
-      className="btn-outline"
-    >
+          <a 
+  href="/CV_Tomas_v2.pdf" 
+  download="CV_Tomas_v2.pdf" 
+  target="_blank"             /* <--- ADICIONA ISTO */
+  rel="noopener noreferrer"   /* <--- E ISTO (Segurança) */
+  className="btn-outline"
+> 
       {/* Ícone SVG de Download para ficar bonito */}
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
