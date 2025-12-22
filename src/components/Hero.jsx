@@ -18,7 +18,7 @@ const Hero = () => {
           <div style={{display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center'}}> 
             <a href="#projects" className="btn">Ver Projetos</a>
             <a 
-      href="/public/CV_Tomas_v2.pdf" 
+      href="/CV_Tomas_v2.pdf" 
       download="CV_Tomas_v2.pdf" 
       className="btn-outline"
     >
