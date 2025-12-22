@@ -10,9 +10,8 @@ const Hero = () => {
           <h1>Olá, sou o Tomás Gameiro<br />Web Developer.</h1>
           
           <p className="hero-bio">
-            Sou um desenvolvedor web apaixonado por o mundo tecnoloógico, 
-            desde a <strong>Programação</strong> ao desenvolvimento de <strong>Videojogos</strong>. 
-            Transformo ideias complexas em interfaces limpas, interativas e memoráveis. 
+            Sou um desenvolvedor web apaixonado por o mundo tecnológico, 
+            desde a <strong>Programação</strong> ao desenvolvimento de <strong>Videojogos</strong>.  
             O meu foco é criar experiências incríveis a partir de algo que amo fazer.
           </p>
 
@@ -42,6 +41,7 @@ const Hero = () => {
         </div>
 
       </div>
+      
 
       {/* Indicador de Scroll (Rato) */}
       <div className="scroll-indicator">

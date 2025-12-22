@@ -98,11 +98,19 @@ const Projects = () => {
           <div className="modal-content" onClick={(e) => e.stopPropagation()}>
             <button className="close-btn" onClick={() => setSelectedProject(null)}>×</button>
             
-            <img 
-                src={selectedProject.image} 
-                alt={selectedProject.title} 
-                style={{width: '100%', borderRadius: '8px', maxHeight: '300px', objectFit: 'cover'}}
-            />
+          <img 
+  src={selectedProject.image} 
+  alt={selectedProject.title} 
+  style={{
+    width: '100%', 
+    borderRadius: '8px', 
+    maxHeight: '50vh',     
+    objectFit: 'contain', 
+    backgroundColor: 'rgba(0,0,0,0.2)', 
+    display: 'block',
+    margin: '0 auto'      
+  }}
+/>
             
             <h2 style={{marginTop: '1.5rem', marginBottom: '0.5rem'}}>{selectedProject.title}</h2>
             

@@ -4,7 +4,8 @@ import Hero from './components/Hero';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Contact from './components/Contact';
-
+import Footer from './components/Footer';
+import Education from './components/Education';
 
 function App() {
   return (
@@ -14,16 +15,13 @@ function App() {
       <main>
         <Navbar />
         <Hero />
+        <Education/>
         <Skills />
         <Projects />
         <Contact />
+        <Footer />
       </main>
-      
-      <footer>
-        <p style={{textAlign: 'center', padding: '2rem', color: 'var(--muted)'}}>
-          © 2025 Desenvolvido com React & Vite
-        </p>
-      </footer>
+
     </>
   );
 }

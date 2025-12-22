@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import logoImg from '../assets/logo.png'; 
 const navLinks = [
+  { id: 'education', label: 'Educação' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Trabalhos' },
   { id: 'contact', label: 'Contacto' },
