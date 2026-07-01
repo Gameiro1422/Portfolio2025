@@ -60,7 +60,7 @@ const Contact = () => {
 <div className="form-container">
     
     {/* Este título agora vai herdar o estilo do CSS que mudámos acima */}
-    <h3>Envie uma mensagem</h3>
+    <h3>Gostaste? Contacta-me</h3>
 
     <form 
       action="https://formspree.io/f/xkowngen" 

@@ -949,3 +949,46 @@ ul {
   font-size: 0.9rem;
   line-height: 1.6;
 }
+/* Tudo o que estiver aqui dentro só acontece quando fazes Ctrl+P */
+@media print {
+  /* 1. Poupar tinta (O teu site é escuro, em papel vai ficar uma mancha preta) */
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+
+  /* 2. Esconder coisas inúteis em papel */
+  .navbar, .scroll-indicator, .aurora-container, .modal-overlay {
+    display: none !important;
+  }
+
+  /* 3. Ajustar tamanhos para A4 */
+  .hero h1 {
+    font-size: 24pt !important; /* Em impressão usa-se 'pt', não 'rem' */
+    color: black !important;
+  }
+  
+  .container-custom {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* 4. Forçar quebras de página (para não cortar projetos a meio) */
+  .project-card, .hero, #skills {
+    page-break-inside: avoid;
+    margin-bottom: 2cm;
+  }
+  
+  a {
+    text-decoration: underline;
+    color: black !important;
+  }
+  
+  /* Mostrar o URL dos links ao lado do texto para as pessoas saberem para onde vai */
+  a::after {
+    content: " (" attr(href) ")";
+    font-size: 10pt;
+  }
+}

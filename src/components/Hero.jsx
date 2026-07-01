@@ -3,11 +3,12 @@ import profilePic from '../assets/Tomas.jpg';
 const Hero = () => {
   return (
     <header className="hero">
+      <div className="container-custom">
       <div className="hero-split">
         
         {/* Lado Esquerdo: Texto */}
         <div className="hero-text-area">
-          <h1>Olá, sou o Tomás Gameiro<br />Web Developer.</h1>
+          <h1>Tomás Gameiro<br />Web Developer.</h1>
           
           <p className="hero-bio">
             Sou um desenvolvedor web apaixonado por o mundo tecnológico, 
@@ -18,13 +19,13 @@ const Hero = () => {
           <div style={{display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center'}}> 
             <a href="#projects" className="btn">Ver Projetos</a>
           <a 
-  href="/CV_Tomas_v2.pdf" 
-  download="CV_Tomas_v2.pdf" 
-  target="_blank"             /* <--- ADICIONA ISTO */
-  rel="noopener noreferrer"   /* <--- E ISTO (Segurança) */
-  className="btn-outline"
-> 
-      {/* Ícone SVG de Download para ficar bonito */}
+          href="../public/CV_Tomas_v2.pdf" 
+          download="CV_Tomas_v2.pdf" 
+          target="_blank"             
+          rel="noopener noreferrer"   
+          className="btn-outline"
+          >  
+      {/* Ícone SVG de Download */}
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
         <polyline points="7 10 12 15 17 10"></polyline>
@@ -33,7 +34,8 @@ const Hero = () => {
       Download CV
     </a>
           </div>
-        </div>
+         
+         </div> 
 
         {/* Lado Direito: Imagem com Efeito */}
         <div className="hero-img-area">
@@ -50,6 +52,7 @@ const Hero = () => {
         <div className="mouse">
             <div className="wheel"></div>
         </div>
+      </div>
       </div>
     </header>
   );

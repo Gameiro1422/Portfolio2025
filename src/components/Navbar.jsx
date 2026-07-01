@@ -14,6 +14,7 @@ const Navbar = () => {
 
   return (
     <nav className="navbar">
+     <div className="container-custom" style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%'}}>
       <div className="logo">
         <img src={logoImg} alt="Logo" />
       </div>
@@ -58,6 +59,7 @@ const Navbar = () => {
           </li>
         ))}
       </ul>
+      </div>
     </nav>
   );
 };

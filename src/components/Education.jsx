@@ -1,10 +1,10 @@
 const educationData = [
   {
     id: 1,
-    year: "2023 - Presente", 
+    year: "2023 - 2026", 
     course: "Licenciatura em Comunicação e Multimédia",
     school: "UTAD - Universidade de Trás-os-Montes e Alto Douro",
-    details: "Foco em Desenvolvimento Web, Design, e Produção Audiovisual."
+    details: "Foco em Desenvolvimento Web, Design, e Produção Audiovisual. Média final de 15 valores"
   },
   {
     id: 2,

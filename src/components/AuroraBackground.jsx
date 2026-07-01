@@ -17,7 +17,6 @@ const AuroraBackground = () => {
 
     document.addEventListener('mousemove', handleMouseMove);
 
-    // Limpeza: remove o evento quando o componente sai do ecrã (boa prática)
     return () => document.removeEventListener('mousemove', handleMouseMove);
   }, []);
 

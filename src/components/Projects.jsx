@@ -2,12 +2,11 @@ import { useState } from 'react';
 import Projectimg from '../assets/runapp.png';
 import Projectdaw from '../assets/Daw1.png';
 import Projectjogo from '../assets/jogo.jpg';
-// 1. Dados enriquecidos (Com descrição detalhada)
+import ProjectAutoBrilho from '../assets/AutobRILHOFOTO.png';
 const projectsData = [
   {
     id: 1,
     title: "Run Club Vila Real",
-    // Dica: Usa o print da Home Page com o novo design verde (o ficheiro image_3bb638.png que enviaste)
     image: Projectimg, 
     tech: ["Flutter", "Firebase", "Google Maps API", "Dart"],
     shortDesc: "Aplicação móvel social para tracking de corrida e gamificação.",
@@ -19,9 +18,7 @@ const projectsData = [
       "Navegação de Rotas Pré-definidas",
       "Histórico de Atividades com Snapshots"
     ],
-    // Se tiveres um vídeo no YouTube a mostrar a app, mete aqui. Se não, deixa # ou mete o link do Figma.
     demoLink: "#", 
-    // O link do teu repositório GitHub
     codeLink: "https://github.com/Gameiro1422/Projeto-2025"
   },
   {
@@ -40,13 +37,13 @@ const projectsData = [
     "Renderização otimizada com Universal Render Pipeline (URP)",
     "Interface de utilizador para Game Over e transição de cenas"
   ],
-  demoLink: "#", // Link para o seu itch.io ou build se tiver
-  codeLink: "https://github.com/Gameiro1422/THEUNKNOWRUINS"  // Link para o seu repositório GitHub (onde o seu colega também vai buscar)
+  demoLink: "#",
+  codeLink: "https://github.com/Gameiro1422/THEUNKNOWRUINS"  
 },
 {
   id: 3,
   title: "Agência de Viagens",
-  image: Projectdaw, // O teu screenshot do site
+  image: Projectdaw,
   tech: ["PHP", "HTML", "CSS", "JavaScript", "MySQL"],
   shortDesc: "Aplicação web de e-commerce para gestão e venda de viagens.",
   description: "Plataforma web desenvolvida em PHP nativo para reserva e compra de pacotes de viagens. O sistema utiliza uma arquitetura modular para gerir utilizadores, produtos e o carrinho de compras, com foco na segurança dos dados e na experiência do utilizador.",
@@ -61,6 +58,24 @@ const projectsData = [
   ],
   demoLink: "#", 
   codeLink: "https://github.com/Gameiro1422/Globetrek-Travel-Agency/tree/main/TPDAW1" 
+},
+{
+  id: 4,
+  title: "AutoBrilho",
+  image: ProjectAutoBrilho, 
+  tech: ["HTML", "CSS", "JavaScript", "API de Reservas"], 
+  shortDesc: "Website profissional de car detailing com sistema de marcações e calendário integrado.",
+  description: "Plataforma web desenvolvida para um serviço profissional de estética automóvel. O projeto englobou todo o processo, desde a idealização do UI/UX e configuração de domínio, até à integração de um sistema funcional de reservas, permitindo aos clientes agendar serviços de forma direta e eficiente.",
+  features: [
+    "Design de interface (UI) atrativo e responsivo, otimizado para o setor automóvel",
+    "Sistema integrado de reservas para agendamento autónomo de serviços",
+    "Sincronização e gestão de calendário em tempo real para controlo de disponibilidade",
+    "Configuração de domínio próprio e estruturação da presença online do negócio",
+    "Foco na Experiência do Utilizador (UX) para uma navegação intuitiva e maximização de conversões",
+    "Apresentação dinâmica e estruturada do catálogo de serviços de detalhe"
+  ],
+  demoLink: "https://auto-brilho-yl5q.vercel.app/", 
+  codeLink: "https://github.com/Gameiro1422/AutoBrilho"  
 }
 ];
 
